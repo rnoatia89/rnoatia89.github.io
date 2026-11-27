@@ -1,4 +1,4 @@
-#Hello everyone!
+Hello everyone!
 
 My name is Riaz Noatia. I am currently pursuing my Bachelor of Technology in Electronics and Communication Engineering (ECE) at the National Institute of Technology Agartala.
 
