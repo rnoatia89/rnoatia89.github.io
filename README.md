@@ -1,3 +1,3 @@
 Hello everyone!
 
-will be updating soon!!!!!
+will be update soon!!!!!
